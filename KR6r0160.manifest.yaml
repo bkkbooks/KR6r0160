@@ -1,0 +1,1633 @@
+canonical_identifier: bkk:krp/KR6r0160/v1
+canonical_location: https://kanripo.org/bkk/KR6r0160/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 緇門崇行錄
+  identifiers:
+    alt_id:
+    - X87n1627
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X87/X87n1627.xml
+    old_id: X87n1627
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0160_000.yaml, hash: 'sha256:b394366c9c12f23b0d3757273a1176446708bb224f966379314d81f3e9229686'}
+  - {seq: 1, filename: KR6r0160_001.yaml, hash: 'sha256:03ecb7757fc9d2d3fde2c58471803f43ae31dffc4449fed1acf3c39fe2b71f29'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0160_000.markers.yaml, hash: 'sha256:ff3cadf50bf50b76d2422e49db9a6c20333a73b4e3dba94df932f267cf7c265b'}
+  - {seq: 1, role: markers, filename: assets/KR6r0160_001.markers.yaml, hash: 'sha256:1ca1371a447a594f7aef08ba9fb1755902c8ecbd0da59e5db1994cb81de1ef09'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6r0160_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1627-A 緇門崇行錄敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0160_X_000-mulu-2
+    span:
+    - front
+    - 691
+    - 691
+  label: 緇門崇行錄目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 17439
+  label: 緇門崇行錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 清素之行第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-2
+    span:
+    - body
+    - 16
+    - 16
+  label: 不作齋會
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-3
+    span:
+    - body
+    - 180
+    - 180
+  label: 受施隨散
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-4
+    span:
+    - body
+    - 285
+    - 285
+  label: 蟲鳴塵積
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-5
+    span:
+    - body
+    - 369
+    - 369
+  label: 左溪遁跡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-6
+    span:
+    - body
+    - 516
+    - 516
+  label: 遺錢不顧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-7
+    span:
+    - body
+    - 682
+    - 682
+  label: 不畜衣糧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-8
+    span:
+    - body
+    - 756
+    - 756
+  label: 䞋施不憶
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-9
+    span:
+    - body
+    - 813
+    - 813
+  label: 門不掩閉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-10
+    span:
+    - body
+    - 910
+    - 910
+  label: 人疑僕從
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-11
+    span:
+    - body
+    - 1052
+    - 1052
+  label: 荷衣松食
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-12
+    span:
+    - body
+    - 1121
+    - 1121
+  label: 鹿鳥為侶
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-13
+    span:
+    - body
+    - 1246
+    - 1246
+  label: 少欲知足
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-14
+    span:
+    - body
+    - 1296
+    - 1296
+  label: 誨眾清約
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-15
+    span:
+    - body
+    - 1401
+    - 1401
+  label: 衲衣一食
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-16
+    span:
+    - body
+    - 1486
+    - 1486
+  label: 獨守死闕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-17
+    span:
+    - body
+    - 1637
+    - 1637
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-18
+    span:
+    - body
+    - 1699
+    - 1699
+  label: 嚴正之行第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-19
+    span:
+    - body
+    - 1705
+    - 1705
+  label: 禁拒女尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-20
+    span:
+    - body
+    - 1793
+    - 1793
+  label: 幼絕戲掉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-21
+    span:
+    - body
+    - 1909
+    - 1909
+  label: 嚴訓侍者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-22
+    span:
+    - body
+    - 2074
+    - 2074
+  label: 破壞酒器
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-23
+    span:
+    - body
+    - 2233
+    - 2233
+  label: 不面女人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-24
+    span:
+    - body
+    - 2394
+    - 2394
+  label: 力衛殿堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-25
+    span:
+    - body
+    - 2529
+    - 2529
+  label: 擯黜豪尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-26
+    span:
+    - body
+    - 2616
+    - 2616
+  label: 不受仙書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-27
+    span:
+    - body
+    - 2716
+    - 2716
+  label: 闔門拒子
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-28
+    span:
+    - body
+    - 2799
+    - 2799
+  label: 抗章不屈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-29
+    span:
+    - body
+    - 2905
+    - 2905
+  label: 防心離過
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-30
+    span:
+    - body
+    - 3050
+    - 3050
+  label: 終夜拱手
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-31
+    span:
+    - body
+    - 3084
+    - 3084
+  label: 不談世事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-32
+    span:
+    - body
+    - 3210
+    - 3210
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-33
+    span:
+    - body
+    - 3292
+    - 3292
+  label: 尊師之行第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-34
+    span:
+    - body
+    - 3298
+    - 3298
+  label: 力役田舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-35
+    span:
+    - body
+    - 3479
+    - 3479
+  label: 受杖自責
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-36
+    span:
+    - body
+    - 3636
+    - 3636
+  label: 為師禮懺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-37
+    span:
+    - body
+    - 3707
+    - 3707
+  label: 立雪過膝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-38
+    span:
+    - body
+    - 3959
+    - 3959
+  label: 離師悔責
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-39
+    span:
+    - body
+    - 4165
+    - 4165
+  label: 迎居正寢
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-40
+    span:
+    - body
+    - 4225
+    - 4225
+  label: 歷年執侍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-41
+    span:
+    - body
+    - 4356
+    - 4356
+  label: 謹守遺命
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-42
+    span:
+    - body
+    - 4537
+    - 4537
+  label: 遵訓終隱
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-43
+    span:
+    - body
+    - 4630
+    - 4630
+  label: 兵難不離
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-44
+    span:
+    - body
+    - 4754
+    - 4754
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-45
+    span:
+    - body
+    - 4873
+    - 4873
+  label: 孝親之行第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-46
+    span:
+    - body
+    - 4879
+    - 4879
+  label: 蘭盆勝會
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-47
+    span:
+    - body
+    - 5056
+    - 5056
+  label: 母必親供
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-48
+    span:
+    - body
+    - 5162
+    - 5162
+  label: 居喪不食
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-49
+    span:
+    - body
+    - 5337
+    - 5337
+  label: 泣血哀毀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-50
+    span:
+    - body
+    - 5380
+    - 5380
+  label: 荷擔聽學
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-51
+    span:
+    - body
+    - 5430
+    - 5430
+  label: 鑿井報父
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-52
+    span:
+    - body
+    - 5492
+    - 5492
+  label: 禮塔救母
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-53
+    span:
+    - body
+    - 5655
+    - 5655
+  label: 悟道報父
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-54
+    span:
+    - body
+    - 5768
+    - 5768
+  label: 刲股出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-55
+    span:
+    - body
+    - 5839
+    - 5839
+  label: 織蒲供母
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-56
+    span:
+    - body
+    - 5892
+    - 5892
+  label: 誠感父骨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-57
+    span:
+    - body
+    - 6117
+    - 6117
+  label: 念佛度母
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-58
+    span:
+    - body
+    - 6237
+    - 6237
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-59
+    span:
+    - body
+    - 6352
+    - 6352
+  label: 忠君之行第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-60
+    span:
+    - body
+    - 6358
+    - 6358
+  label: 開陳報應
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-61
+    span:
+    - body
+    - 6516
+    - 6516
+  label: 勸善弭災
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-62
+    span:
+    - body
+    - 6579
+    - 6579
+  label: 規諫殺戮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-63
+    span:
+    - body
+    - 6752
+    - 6752
+  label: 巧論齋戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-64
+    span:
+    - body
+    - 7049
+    - 7049
+  label: 較論供養
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-65
+    span:
+    - body
+    - 7172
+    - 7172
+  label: 說法悟主
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-66
+    span:
+    - body
+    - 7262
+    - 7262
+  label: 感悟東宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-67
+    span:
+    - body
+    - 7468
+    - 7468
+  label: 勸斷屠殺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-68
+    span:
+    - body
+    - 7535
+    - 7535
+  label: 勸修懺法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-69
+    span:
+    - body
+    - 7626
+    - 7626
+  label: 受罰不欺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-70
+    span:
+    - body
+    - 7828
+    - 7828
+  label: 咏花諷諫
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-71
+    span:
+    - body
+    - 7967
+    - 7967
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-72
+    span:
+    - body
+    - 8039
+    - 8039
+  label: 慈物之行第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-73
+    span:
+    - body
+    - 8045
+    - 8045
+  label: 忍苦護鵞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-74
+    span:
+    - body
+    - 8145
+    - 8145
+  label: 護鴨絕飲
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-75
+    span:
+    - body
+    - 8296
+    - 8296
+  label: 贖養生命
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-76
+    span:
+    - body
+    - 8386
+    - 8386
+  label: 悲敬行施
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-77
+    span:
+    - body
+    - 8483
+    - 8483
+  label: 買放生池
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-78
+    span:
+    - body
+    - 8569
+    - 8569
+  label: 割耳救雉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-79
+    span:
+    - body
+    - 8656
+    - 8656
+  label: 濟貧詣官
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-80
+    span:
+    - body
+    - 8772
+    - 8772
+  label: 躬處癘坊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-81
+    span:
+    - body
+    - 8893
+    - 8893
+  label: 口吮腹癰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-82
+    span:
+    - body
+    - 9032
+    - 9032
+  label: 惠養羣鼠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-83
+    span:
+    - body
+    - 9066
+    - 9066
+  label: 氈被畜狗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-84
+    span:
+    - body
+    - 9123
+    - 9123
+  label: 穢疾不嫌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-85
+    span:
+    - body
+    - 9196
+    - 9196
+  label: 看疾遇聖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-86
+    span:
+    - body
+    - 9294
+    - 9294
+  label: 行先執󰆠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-87
+    span:
+    - body
+    - 9343
+    - 9343
+  label: 贍濟乞人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-88
+    span:
+    - body
+    - 9414
+    - 9414
+  label: 施戒放生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-89
+    span:
+    - body
+    - 9497
+    - 9497
+  label: 看病如己
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-90
+    span:
+    - body
+    - 9636
+    - 9636
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-91
+    span:
+    - body
+    - 9747
+    - 9747
+  label: 高尚之行第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-92
+    span:
+    - body
+    - 9753
+    - 9753
+  label: 避寵入山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-93
+    span:
+    - body
+    - 9812
+    - 9812
+  label: 眾服清散
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-94
+    span:
+    - body
+    - 9940
+    - 9940
+  label: 不享王供
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-95
+    span:
+    - body
+    - 10016
+    - 10016
+  label: 駕不迎送
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-96
+    span:
+    - body
+    - 10085
+    - 10085
+  label: 不結貴遊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-97
+    span:
+    - body
+    - 10144
+    - 10144
+  label: 不引賊路
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-98
+    span:
+    - body
+    - 10216
+    - 10216
+  label: 屢徵不就
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-99
+    span:
+    - body
+    - 10280
+    - 10280
+  label: 寧死不起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-100
+    span:
+    - body
+    - 10397
+    - 10397
+  label: 三詔不赴
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-101
+    span:
+    - body
+    - 10535
+    - 10535
+  label: 詔至不起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-102
+    span:
+    - body
+    - 10621
+    - 10621
+  label: 冐死納僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-103
+    span:
+    - body
+    - 10688
+    - 10688
+  label: 不赴俗筵
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-104
+    span:
+    - body
+    - 10809
+    - 10809
+  label: 不受衣號
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-105
+    span:
+    - body
+    - 10885
+    - 10885
+  label: 力辭賜紫
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-106
+    span:
+    - body
+    - 11110
+    - 11110
+  label: 不樂王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-107
+    span:
+    - body
+    - 11217
+    - 11217
+  label: 袖納薦書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-108
+    span:
+    - body
+    - 11404
+    - 11404
+  label: 棄書不拆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-109
+    span:
+    - body
+    - 11566
+    - 11566
+  label: 對使焚鉢
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-110
+    span:
+    - body
+    - 11688
+    - 11688
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-111
+    span:
+    - body
+    - 11834
+    - 11834
+  label: 遲重之行第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-112
+    span:
+    - body
+    - 11840
+    - 11840
+  label: 傳法久隱
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-113
+    span:
+    - body
+    - 11977
+    - 11977
+  label: 十年祕重
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-114
+    span:
+    - body
+    - 12086
+    - 12086
+  label: 不宜靈異
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-115
+    span:
+    - body
+    - 12209
+    - 12209
+  label: 混迹樵牧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-116
+    span:
+    - body
+    - 12400
+    - 12400
+  label: 事皆緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-117
+    span:
+    - body
+    - 12452
+    - 12452
+  label: 歷年閉戶
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-118
+    span:
+    - body
+    - 12478
+    - 12478
+  label: 久處深山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-119
+    span:
+    - body
+    - 12573
+    - 12573
+  label: 八請不赴
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-120
+    span:
+    - body
+    - 12721
+    - 12721
+  label: 重法隱山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-121
+    span:
+    - body
+    - 12860
+    - 12860
+  label: 廢寺隱居
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-122
+    span:
+    - body
+    - 12958
+    - 12958
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-123
+    span:
+    - body
+    - 13092
+    - 13092
+  label: 艱苦之行第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-124
+    span:
+    - body
+    - 13098
+    - 13098
+  label: 年老頭陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-125
+    span:
+    - body
+    - 13288
+    - 13288
+  label: 備經險難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-126
+    span:
+    - body
+    - 13659
+    - 13659
+  label: 法滅縗絰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-127
+    span:
+    - body
+    - 13706
+    - 13706
+  label: 刺股制心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-128
+    span:
+    - body
+    - 13753
+    - 13753
+  label: 西竺取經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-129
+    span:
+    - body
+    - 13855
+    - 13855
+  label: 身先苦役
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-130
+    span:
+    - body
+    - 13956
+    - 13956
+  label: 蚤虱不除
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-131
+    span:
+    - body
+    - 14092
+    - 14092
+  label: 六載舂粟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-132
+    span:
+    - body
+    - 14169
+    - 14169
+  label: 不作不食
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-133
+    span:
+    - body
+    - 14316
+    - 14316
+  label: 萬里決疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-134
+    span:
+    - body
+    - 14453
+    - 14453
+  label: 躬自役作
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-135
+    span:
+    - body
+    - 14517
+    - 14517
+  label: 卑己苦躬
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-136
+    span:
+    - body
+    - 14636
+    - 14636
+  label: 刻苦事眾
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-137
+    span:
+    - body
+    - 14689
+    - 14689
+  label: 行不辭勞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-138
+    span:
+    - body
+    - 14815
+    - 14815
+  label: 常行乞食
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-139
+    span:
+    - body
+    - 14918
+    - 14918
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-140
+    span:
+    - body
+    - 15045
+    - 15045
+  label: 感應之行第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-141
+    span:
+    - body
+    - 15051
+    - 15051
+  label: 精誠感戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-142
+    span:
+    - body
+    - 15139
+    - 15139
+  label: 懺獲妙音
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-143
+    span:
+    - body
+    - 15198
+    - 15198
+  label: 誓師子座
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-144
+    span:
+    - body
+    - 15394
+    - 15394
+  label: 夢中易首
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-145
+    span:
+    - body
+    - 15485
+    - 15485
+  label: 廢戒懺悔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-146
+    span:
+    - body
+    - 15705
+    - 15705
+  label: 癘疾獲瘳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-147
+    span:
+    - body
+    - 15857
+    - 15857
+  label: 勤苦發解
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-148
+    span:
+    - body
+    - 15932
+    - 15932
+  label: 禮懺延壽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-149
+    span:
+    - body
+    - 16097
+    - 16097
+  label: 誦經延壽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-150
+    span:
+    - body
+    - 16283
+    - 16283
+  label: 扣鐘拔苦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-151
+    span:
+    - body
+    - 16423
+    - 16423
+  label: 天神護體
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-152
+    span:
+    - body
+    - 16629
+    - 16629
+  label: 感示淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-153
+    span:
+    - body
+    - 16797
+    - 16797
+  label: 甘露灌口
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-154
+    span:
+    - body
+    - 16855
+    - 16855
+  label: 懺感授記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-155
+    span:
+    - body
+    - 16943
+    - 16943
+  label: 口出青蓮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-156
+    span:
+    - body
+    - 17024
+    - 17024
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0160_X_001-mulu-157
+    span:
+    - body
+    - 17136
+    - 17136
+  label: No. 1627-B 緇門崇行錄跋
+  type: mulu
+  level: 1
+hash: sha256:05a822650b3f0c34e69e7a587948ca547bec603f499246204a1f523d32143c7e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
