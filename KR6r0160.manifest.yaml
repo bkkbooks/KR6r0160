@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0160_000.yaml, hash: 'sha256:b394366c9c12f23b0d3757273a1176446708bb224f966379314d81f3e9229686'}
-  - {seq: 1, filename: KR6r0160_001.yaml, hash: 'sha256:03ecb7757fc9d2d3fde2c58471803f43ae31dffc4449fed1acf3c39fe2b71f29'}
+  - {seq: 0, filename: KR6r0160_000.yaml, hash: 'sha256:31c298427180230d7a7b75c2fc2a72cf76aad1cb03d1c31ab21e421c9b91c871'}
+  - {seq: 1, filename: KR6r0160_001.yaml, hash: 'sha256:01af54b1796b88f1ca2c5ce6a2493a200ac81494c9a6497d0732e2b360d46b4c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0160_000.markers.yaml, hash: 'sha256:ff3cadf50bf50b76d2422e49db9a6c20333a73b4e3dba94df932f267cf7c265b'}
-  - {seq: 1, role: markers, filename: assets/KR6r0160_001.markers.yaml, hash: 'sha256:1ca1371a447a594f7aef08ba9fb1755902c8ecbd0da59e5db1994cb81de1ef09'}
+  - {seq: 0, role: markers, filename: assets/KR6r0160_000.markers.yaml, hash: 'sha256:8bec7c112e05b3eafab97424bea3f139f484ed22d92c104d296e95ddbd24a56e'}
+  - {seq: 1, role: markers, filename: assets/KR6r0160_001.markers.yaml, hash: 'sha256:184b4fd8ce61e2488002ce9ac1ae3748de4dcf4c67cae34cf8fa9ca6ce303eb2'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1627,7 +1627,4 @@ table_of_contents:
   label: No. 1627-B 緇門崇行錄跋
   type: mulu
   level: 1
-hash: sha256:05a822650b3f0c34e69e7a587948ca547bec603f499246204a1f523d32143c7e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5e18296d358ee7f2e97b2e441613e5c13dc4f80e8f8c0393896a30cbcdf0f1c9
