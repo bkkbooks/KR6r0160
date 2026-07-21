@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0160_000.yaml, hash: 'sha256:8377896fb23e5eba4cd0e514d9b44591ea6b5a342768256e457a5fd871ca8bf1'}
+  - {seq: 0, filename: KR6r0160_000.yaml, hash: 'sha256:9fc5b196ee8b64aa80eb2bf48215c30e1a948c21ee8c5518fa1b9f6d659a7b6b'}
   - {seq: 1, filename: KR6r0160_001.yaml, hash: 'sha256:eff65871563eb2ab721712f9e51cbd3e5515ecfaa1d36102a2d3ae561da60c54'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0160_000.markers.yaml, hash: 'sha256:e9959a4405747e1345507f0331baaa12d153401b48153601e07518c9961af981'}
+  - {seq: 0, role: markers, filename: assets/KR6r0160_000.markers.yaml, hash: 'sha256:7ed16acfc7f1c405d7302c13e16dcd8f89ffe3304bf3472bfd7fad6535037ec0'}
   - {seq: 1, role: markers, filename: assets/KR6r0160_001.markers.yaml, hash: 'sha256:4b042d96a2598bc2ec8791bab49198c432b1ce334b0e28033d29d369057e68a0'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6r0160_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1627-A 緇門崇行錄敘
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0160_X_000-mulu-2
     span:
-    - front
+    - body
     - 691
     - 691
   label: 緇門崇行錄目次
@@ -1627,7 +1627,7 @@ table_of_contents:
   label: No. 1627-B 緇門崇行錄跋
   type: mulu
   level: 1
-hash: sha256:b00de7e1c7c7d6080e7493d1f555aaf3f8247cf95b9ce8cfb534c9781ef90a6e
+hash: sha256:1c208e9ee182f9c93fdd4f23787a4c8139c2d879bb562e661b1cecc31dddd4d7
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
